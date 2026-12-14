@@ -33,7 +33,7 @@ The data came from a generator written with AI assistance, so the findings show 
 ## Skills
 
 - **SQL (PostgreSQL):** joins (including finding unmatched rows), CTEs and subqueries, window functions (ROW_NUMBER, RANK, LAG, running totals), frequency distributions, date handling, data-quality checks. Used in both projects.
-- **Power BI:** data modeling, DAX (CALCULATE, time intelligence, VAR / RETURN), Power Query, drill-through pages, custom tooltips, row-level security. Shown in the Olist project.
+- **Power BI:** data modeling, DAX (CALCULATE, time intelligence, VAR / RETURN), Power Query, drill-through pages, custom tooltips, row-level security. Used in the Olist project: data model, date table, DAX measures.
 - **Excel:** XLOOKUP and INDEX/MATCH, SUMIFS / COUNTIFS, dynamic arrays, pivot tables, data cleaning.
 - **Python:** pandas (cleaning, groupby, merge) and SQLAlchemy to load data into PostgreSQL. Shown in the payments project.
 - **SEO and web analytics:** Google Analytics, Google Search Console, Ahrefs, Screaming Frog.
